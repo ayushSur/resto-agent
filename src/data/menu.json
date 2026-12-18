@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Margherita Pizza",
+        "itemId": "margherita-pizza",
+        "description": "A classic Italian pizza with tomato sauce and mozzarella cheese.",
+        "pricePaise": 32000
+    },
+    {
+        "name": "Spaghetti Carbonara",
+        "itemId": "spaghetti-carbonara",
+        "description": "Traditional Roman pasta dish with eggs, cheese, pancetta, and black pepper.",
+        "pricePaise": 40000
+    },
+    {
+        "name": "Caesar Salad",
+        "itemId": "caesar-salad",
+        "description": "Crisp romaine lettuce with Caesar dressing, croutons, and Parmesan cheese.",
+        "pricePaise": 35000
+    },
+    {
+        "name": "Grilled Salmon",
+        "itemId": "grilled-salmon",
+        "description": "Fresh salmon fillet grilled to perfection, served with lemon butter sauce.",
+        "pricePaise": 30000
+    },
+    {
+        "name": "Chocolate Lava Cake",
+        "itemId": "chocolate-lava-cake",
+        "description": "Decadent chocolate cake with a molten chocolate center, served with vanilla ice cream.",
+        "pricePaise": 25000
+    },
+    {
+        "name": "Tiramisu",
+        "itemId": "tiramisu",
+        "description": "Classic Italian dessert made with layers of coffee-soaked ladyfingers and mascarpone cream.",
+        "pricePaise": 33000
+    }
+]
