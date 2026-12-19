@@ -3,12 +3,15 @@ import * as z from "zod";
 import { tool } from "langchain";
 
 async function getMenu() {
-    console.log("Fetching menu...");
+    // console.log("Fetching menu...");
     return menu;
 }
 
 export const getMenuTool = tool(
-    () => getMenu(),
+    async (_, config) => {
+        config.writer?.("Fetching menu...");
+        return await getMenu();
+    },
     {
         name: "get_menu",
         description: "Fetch the complete menu.",
